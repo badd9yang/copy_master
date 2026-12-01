@@ -1,0 +1,7 @@
+interface:
+  display_name: Flames 智能体 WebSocket 直连助手
+  short_description: 通过 WebSocket 直连 Flames 智能体平台（HMAC 签名鉴权），支持发送文案请求、实时对话、批量投递与白名单连通
+  default_prompt: 请使用 $flames-ws-client 完成当前任务，依据“Flames 智能体 WebSocket 直连助手”的流程验证并交付结果。
+  brand_color: '#722ED1'
+  icon_small: ./assets/icon-small.svg
+  icon_large: ./assets/icon-large.svg
